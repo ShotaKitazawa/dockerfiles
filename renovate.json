@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Hold HashiCorp updates until HCSEC-2026-64 (release signing key exposure) is resolved",
+      "matchPackageNames": [
+        "hashicorp/**"
+      ],
+      "enabled": false
+    }
   ]
 }
